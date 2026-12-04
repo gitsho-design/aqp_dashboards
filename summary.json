@@ -1,0 +1,532 @@
+{
+  "dataset": {
+    "year": "2025",
+    "files": "12",
+    "raw_rows": "48722602",
+    "clean_rows": "45866853",
+    "removed_rows": "2855749",
+    "load_seconds": "108.9"
+  },
+  "trips_by_month": {
+    "1": 3330662,
+    "2": 3394337,
+    "3": 3935932,
+    "4": 3783281,
+    "5": 4265758,
+    "6": 4046701,
+    "7": 3651400,
+    "8": 3312503,
+    "9": 3997769,
+    "10": 4106839,
+    "11": 3785717,
+    "12": 4255954
+  },
+  "samples": [
+    {
+      "name": "sample_1pct",
+      "rows": 460293,
+      "fraction": 0.010035417079955321
+    },
+    {
+      "name": "sample_5pct",
+      "rows": 2296420,
+      "fraction": 0.05006709311406213
+    },
+    {
+      "name": "sample_strat",
+      "rows": 585465,
+      "fraction": 0.012764446690946946
+    },
+    {
+      "name": "catalog_day",
+      "rows": 10811,
+      "fraction": 0.00023570398431302885
+    },
+    {
+      "name": "catalog_hour",
+      "rows": 8494,
+      "fraction": 0.00018518820116130487
+    },
+    {
+      "name": "catalog_zone",
+      "rows": 13994,
+      "fraction": 0.0003051005047152461
+    }
+  ],
+  "error_limit": 0.05,
+  "n_queries": 130,
+  "n_templates": 20,
+  "n_aggregate_queries": 93,
+  "rq1": [
+    {
+      "sample": "sample_1pct",
+      "median_speedup": 3.2582717523441915,
+      "median_speedup_full_year": 11.270973889594345,
+      "median_speedup_month_filtered": 3.028261157317483,
+      "median_rel_error": 0.03597493598052496,
+      "queries_with_missing_groups": 20
+    },
+    {
+      "sample": "sample_5pct",
+      "median_speedup": 2.3364745302505514,
+      "median_speedup_full_year": 6.224370284508431,
+      "median_speedup_month_filtered": 2.251511865026959,
+      "median_rel_error": 0.0159860259784129,
+      "queries_with_missing_groups": 17
+    },
+    {
+      "sample": "sample_strat",
+      "median_speedup": 2.6484031419626834,
+      "median_speedup_full_year": 8.232968617890874,
+      "median_speedup_month_filtered": 2.5083675833046395,
+      "median_rel_error": 0.008542042967257597,
+      "queries_with_missing_groups": 9
+    }
+  ],
+  "rq1_max_speedup": {
+    "query": "T02",
+    "title": "Revenue and trips by month",
+    "sample": "sample_1pct",
+    "speedup": 14.854626997807593
+  },
+  "rq1_month_filtered_exact_ms": {
+    "min": 4.9406999969505705,
+    "median": 10.744750004960224,
+    "max": 25.18150000105379
+  },
+  "rq1_rare_groups_median_error": {
+    "T08": {
+      "sample_1pct": 0.550656244055935,
+      "sample_5pct": 0.13072739419053886,
+      "sample_strat": 7.555602954085972e-17
+    },
+    "T09": {
+      "sample_1pct": 0.40162315348538047,
+      "sample_5pct": 0.10471032564332272,
+      "sample_strat": 1.5181688333176556e-16
+    }
+  },
+  "rq2": [
+    {
+      "observed_bucket": "0 (missing)",
+      "AVG": 0.0,
+      "COUNT": 0.0,
+      "SUM": 0.0
+    },
+    {
+      "observed_bucket": "1 to 4",
+      "AVG": 0.5904,
+      "COUNT": 0.9528,
+      "SUM": 0.7564
+    },
+    {
+      "observed_bucket": "5 to 29",
+      "AVG": 0.8108,
+      "COUNT": 0.9589,
+      "SUM": 0.9003
+    },
+    {
+      "observed_bucket": "30 to 99",
+      "AVG": 0.8194,
+      "COUNT": 0.951,
+      "SUM": 0.943
+    },
+    {
+      "observed_bucket": "100 to 999",
+      "AVG": 0.7355,
+      "COUNT": 0.9508,
+      "SUM": 0.9482
+    },
+    {
+      "observed_bucket": "1000+",
+      "AVG": 0.8661,
+      "COUNT": 0.947,
+      "SUM": 0.9494
+    }
+  ],
+  "rq2_by_query": {
+    "by_month_borough_payment": [
+      {
+        "observed_bucket": "0 (missing)",
+        "AVG": 0.0,
+        "COUNT": 0.0,
+        "SUM": 0.0
+      },
+      {
+        "observed_bucket": "1 to 4",
+        "AVG": 0.6211,
+        "COUNT": 0.9569,
+        "SUM": 0.7478
+      },
+      {
+        "observed_bucket": "5 to 29",
+        "AVG": 0.7815,
+        "COUNT": 0.9663,
+        "SUM": 0.8963
+      },
+      {
+        "observed_bucket": "30 to 99",
+        "AVG": 0.6312,
+        "COUNT": 0.9517,
+        "SUM": 0.9452
+      },
+      {
+        "observed_bucket": "100 to 999",
+        "AVG": 0.516,
+        "COUNT": 0.9515,
+        "SUM": 0.9501
+      },
+      {
+        "observed_bucket": "1000+",
+        "AVG": 0.7777,
+        "COUNT": 0.947,
+        "SUM": 0.9504
+      }
+    ],
+    "by_zone": [
+      {
+        "observed_bucket": "0 (missing)",
+        "AVG": 0.0,
+        "COUNT": 0.0,
+        "SUM": 0.0
+      },
+      {
+        "observed_bucket": "1 to 4",
+        "AVG": 0.4116,
+        "COUNT": 0.9286,
+        "SUM": 0.8064
+      },
+      {
+        "observed_bucket": "5 to 29",
+        "AVG": 0.8662,
+        "COUNT": 0.9449,
+        "SUM": 0.9079
+      },
+      {
+        "observed_bucket": "30 to 99",
+        "AVG": 0.9331,
+        "COUNT": 0.9506,
+        "SUM": 0.9417
+      },
+      {
+        "observed_bucket": "100 to 999",
+        "AVG": 0.9465,
+        "COUNT": 0.95,
+        "SUM": 0.9464
+      },
+      {
+        "observed_bucket": "1000+",
+        "AVG": 0.9498,
+        "COUNT": 0.9471,
+        "SUM": 0.9485
+      }
+    ]
+  },
+  "rq2_zero_width": {
+    "share_of_trusted": 0.05513451904020686,
+    "coverage_when_zero_width": 0.0910212897253934,
+    "trusted_coverage_excluding_zero_width": 0.9436737633343836
+  },
+  "rq2_trusted_coverage": 0.8966631792935092,
+  "rq2_untrusted_coverage": 0.5054864246894856,
+  "rq3": {
+    "share_approximated": 0.35384615384615387,
+    "routes": {
+      "exact": 84,
+      "sample_5pct": 17,
+      "sample_1pct": 16,
+      "sample_strat": 13
+    },
+    "rules": {
+      "Rule 6": 47,
+      "Rule 4": 46,
+      "Rule 2": 25,
+      "Rule 1": 12
+    },
+    "escalations": 0,
+    "router_groups_over_limit": 2,
+    "router_bounds_over_limit": 0,
+    "always1_groups_over_limit_or_missing": 2595,
+    "always1_wrong_queries": 110,
+    "total_groups": 4444,
+    "total_ms": {
+      "exact": 3081.3001999413245,
+      "router_cold": 3131.2129999278113,
+      "router_warm": 2745.3527999896323,
+      "always_1pct": 488.9158999649226
+    },
+    "approx_queries_median_speedup_cold": 0.8446036305904415,
+    "approx_queries_median_speedup_warm": 1.2085177435914245,
+    "full_year_approx_queries": 5,
+    "full_year_median_speedup_cold": 3.6156043522249544,
+    "full_year_median_speedup_warm": 5.559770819604292,
+    "month_filtered_approx_queries": 41,
+    "month_filtered_median_ms": {
+      "exact": 9.272600000258535,
+      "cold": 11.300099999061786,
+      "warm": 7.935400004498661
+    },
+    "median_predict_ms": 3.74,
+    "fallback_queries_median_overhead_ms": 4.542100003163796,
+    "sampled_groups": {
+      "count": 1044,
+      "median_actual_error": 0.008160508885229241,
+      "max_actual_error": 0.05298683766452919,
+      "inside_interval": 0.9521072796934866,
+      "over_limit": 2,
+      "worst": [
+        {
+          "query": "T13[m=11]",
+          "route": "sample_5pct",
+          "group": "3",
+          "measure": "trips",
+          "actual_error": 0.05298683766452919,
+          "reported_bound": 0.044153481340998633
+        },
+        {
+          "query": "T13[m=5]",
+          "route": "sample_5pct",
+          "group": "5",
+          "measure": "trips",
+          "actual_error": 0.050582474070018556,
+          "reported_bound": 0.04596970377667857
+        },
+        {
+          "query": "T15[m=3]",
+          "route": "sample_5pct",
+          "group": "2025-03-01",
+          "measure": "revenue",
+          "actual_error": 0.048648526801186115,
+          "reported_bound": 0.02560692213979558
+        },
+        {
+          "query": "T13[m=6]",
+          "route": "sample_5pct",
+          "group": "4",
+          "measure": "trips",
+          "actual_error": 0.04537447609791654,
+          "reported_bound": 0.046049767182090015
+        },
+        {
+          "query": "T13[m=5]",
+          "route": "sample_5pct",
+          "group": "2",
+          "measure": "trips",
+          "actual_error": 0.04519915542354078,
+          "reported_bound": 0.036984943652404206
+        }
+      ]
+    }
+  },
+  "rq3_by_template": [
+    {
+      "template": "T01",
+      "approximated": 1.0,
+      "exact_ms": 12.488,
+      "router_ms": 12.667,
+      "router_warm_ms": 8.459
+    },
+    {
+      "template": "T02",
+      "approximated": 1.0,
+      "exact_ms": 45.212,
+      "router_ms": 13.795,
+      "router_warm_ms": 7.506
+    },
+    {
+      "template": "T03",
+      "approximated": 1.0,
+      "exact_ms": 63.868,
+      "router_ms": 17.107,
+      "router_warm_ms": 10.089
+    },
+    {
+      "template": "T04",
+      "approximated": 0.0,
+      "exact_ms": 10.236,
+      "router_ms": 14.842,
+      "router_warm_ms": 10.903
+    },
+    {
+      "template": "T05",
+      "approximated": 0.0,
+      "exact_ms": 19.183,
+      "router_ms": 24.932,
+      "router_warm_ms": 20.063
+    },
+    {
+      "template": "T06",
+      "approximated": 0.0,
+      "exact_ms": 62.41,
+      "router_ms": 57.007,
+      "router_warm_ms": 52.857
+    },
+    {
+      "template": "T07",
+      "approximated": 0.0,
+      "exact_ms": 13.469,
+      "router_ms": 19.057,
+      "router_warm_ms": 14.438
+    },
+    {
+      "template": "T08",
+      "approximated": 1.0,
+      "exact_ms": 5.929,
+      "router_ms": 7.859,
+      "router_warm_ms": 5.271
+    },
+    {
+      "template": "T09",
+      "approximated": 1.0,
+      "exact_ms": 27.222,
+      "router_ms": 15.082,
+      "router_warm_ms": 11.413
+    },
+    {
+      "template": "T10",
+      "approximated": 0.0,
+      "exact_ms": 39.308,
+      "router_ms": 37.676,
+      "router_warm_ms": 31.824
+    },
+    {
+      "template": "T11",
+      "approximated": 0.0,
+      "exact_ms": 48.849,
+      "router_ms": 66.013,
+      "router_warm_ms": 58.629
+    },
+    {
+      "template": "T12",
+      "approximated": 0.0,
+      "exact_ms": 48.792,
+      "router_ms": 48.722,
+      "router_warm_ms": 37.806
+    },
+    {
+      "template": "T13",
+      "approximated": 0.417,
+      "exact_ms": 7.375,
+      "router_ms": 9.533,
+      "router_warm_ms": 7.258
+    },
+    {
+      "template": "T14",
+      "approximated": 1.0,
+      "exact_ms": 49.362,
+      "router_ms": 13.653,
+      "router_warm_ms": 11.447
+    },
+    {
+      "template": "T15",
+      "approximated": 1.0,
+      "exact_ms": 9.367,
+      "router_ms": 11.343,
+      "router_warm_ms": 8.115
+    },
+    {
+      "template": "T16",
+      "approximated": 1.0,
+      "exact_ms": 44.346,
+      "router_ms": 10.99,
+      "router_warm_ms": 7.976
+    },
+    {
+      "template": "T17",
+      "approximated": 0.0,
+      "exact_ms": 13.306,
+      "router_ms": 13.867,
+      "router_warm_ms": 13.726
+    },
+    {
+      "template": "T18",
+      "approximated": 0.0,
+      "exact_ms": 140.574,
+      "router_ms": 109.894,
+      "router_warm_ms": 115.847
+    },
+    {
+      "template": "T19",
+      "approximated": 0.0,
+      "exact_ms": 111.399,
+      "router_ms": 110.623,
+      "router_warm_ms": 104.356
+    },
+    {
+      "template": "T20",
+      "approximated": 0.0,
+      "exact_ms": 5.122,
+      "router_ms": 5.001,
+      "router_warm_ms": 4.954
+    }
+  ],
+  "sensitivity": {
+    "0.01": 0.2153846153846154,
+    "0.02": 0.2230769230769231,
+    "0.05": 0.35384615384615387,
+    "0.1": 0.5615384615384615
+  },
+  "kpi_full_year_1pct": {
+    "sampled_rows": 460293,
+    "trips": {
+      "exact": 45866853.0,
+      "estimate": 46029300.0,
+      "bound": 0.002874461416157188,
+      "plus_minus": 132309.4468627274,
+      "actual_error": 0.003541707995532198
+    },
+    "revenue": {
+      "exact": 1325890042.9601154,
+      "estimate": 1331565959.0,
+      "bound": 0.0036227741807342588,
+      "plus_minus": 4823962.776209831,
+      "actual_error": 0.004280834651426149
+    },
+    "avg_fare": {
+      "exact": 20.13890600843416,
+      "estimate": 20.162069725153327,
+      "bound": 0.0025872177486600577,
+      "plus_minus": 0.052163664642638,
+      "actual_error": 0.0011501973696816943
+    },
+    "avg_tip": {
+      "exact": 3.018639265481787,
+      "estimate": 3.0151250181949325,
+      "bound": 0.003853383797187015,
+      "plus_minus": 0.011618433891605662,
+      "actual_error": 0.0011641825928126188
+    }
+  },
+  "kpi_january_1pct": {
+    "sampled_rows": 33260,
+    "trips": {
+      "exact": 3330662.0,
+      "estimate": 3326000.0,
+      "bound": 0.01069331957737561,
+      "plus_minus": 35565.980914351065,
+      "actual_error": 0.0013997217370000318
+    },
+    "revenue": {
+      "exact": 89465334.12997544,
+      "estimate": 89390904.0,
+      "bound": 0.013499319934411653,
+      "plus_minus": 1206716.4123222828,
+      "actual_error": 0.0008319437992296084
+    },
+    "avg_fare": {
+      "exact": 18.065213077761538,
+      "estimate": 18.07331449188214,
+      "bound": 0.009852706922781711,
+      "plus_minus": 0.17807107081177875,
+      "actual_error": 0.00044845383698106147
+    },
+    "avg_tip": {
+      "exact": 3.087006339880599,
+      "estimate": 3.0838084786530366,
+      "bound": 0.01295052355007884,
+      "plus_minus": 0.039936934326728846,
+      "actual_error": 0.001035910158735197
+    }
+  },
+  "runtime_seconds": 145
+}
