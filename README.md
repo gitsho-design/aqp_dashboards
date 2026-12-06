@@ -86,5 +86,6 @@ On a Mac use python3 instead of python in steps 4 to 7.
 * scripts/build_db.py: step 4
 * scripts/run_experiments.py: step 5
 * scripts/make_charts.py: step 6
-* scripts/make_results.py: step 7
-* dashboard/app.py: step 8 (Exact, Approximate and Comparison pages)
+* dashboard/app.py: step 7 (Exact, Approximate and Comparison pages)
+
+Note: Results may vary when running against the latest dataset. 
